@@ -1,0 +1,7 @@
+mysql:
+  host: localhost
+  auth-data:
+    username: root
+    password: 123456
+    database: LightScore
+    port: 3306

@@ -1,0 +1,17 @@
+name: LightScore
+version: '${project.version}'
+main: org.nick.lightscore.LightScore
+api-version: 1.18
+authors: [ Nick ]
+description: A score for Score storage.
+commands:
+  lightnumadd:
+    description: total num ++
+    aliases: ladd
+    permission: lightnum.add
+    permission-message: "你没有使用此命令的权限"
+  lightnumseek:
+    description: 查看自己的分数
+    aliases: lseek
+    permission: lightnum.seek
+    permission-message: "你没有使用此命令的权限"
